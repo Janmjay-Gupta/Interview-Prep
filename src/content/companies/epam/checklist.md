@@ -1,0 +1,38 @@
+---
+page: checklist
+title: Revision checklist
+order: 6
+---
+
+## Before Round 2
+
+- [ ] I can explain HashMap put/get, resize and treeification without notes
+- [ ] I can state the equals/hashCode contract and three ways it is broken
+- [ ] I can write the fifteen Stream drills from memory
+- [ ] I can explain why `Comparator` is a functional interface
+- [ ] I can draw the ThreadPoolExecutor flow and explain why `newFixedThreadPool` is risky
+- [ ] I can explain volatile vs synchronized and why double-checked locking needs volatile
+- [ ] I can describe a deadlock, how to diagnose it and how to prevent it
+- [ ] I can walk through an OutOfMemoryError investigation
+- [ ] I can list the bean lifecycle in order and say where proxies are created
+- [ ] I can explain constructor injection, circular dependencies and `@Lazy` at an injection point
+- [ ] I can list five reasons `@Transactional` silently does nothing
+- [ ] I can explain N+1 and four fixes with their traps
+- [ ] I can explain idempotency keys, saga and the outbox pattern
+- [ ] I can explain circuit breaker states and retry rules
+- [ ] I solved every EPAM-tagged coding problem under 25 minutes
+
+## Before Round 3
+
+- [ ] I can draw my project's architecture from memory in two minutes
+- [ ] I have four PROOF stories with real evidence
+- [ ] I can run the eight-step design framework on an order system
+- [ ] I can answer ten failure follow-ups for the order, inventory and payment design
+- [ ] I reviewed the four code-review snippets and the nested-if example aloud
+- [ ] I wrote my own answers to the managerial questions
+
+## Day before
+
+- [ ] Read only my flagged questions and the quick-revision lists
+- [ ] Redraw the project diagram once
+- [ ] Sleep on time
