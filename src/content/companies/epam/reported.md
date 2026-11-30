@@ -1,7 +1,7 @@
 ---
 page: public-reports
 title: Public reports
-order: 5
+order: 7
 ---
 
 ## Other topics reported by candidates

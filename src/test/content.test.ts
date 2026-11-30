@@ -44,7 +44,7 @@ describe('content integrity', () => {
   it('every subject declared in meta has topics, and every EPAM company page loads', () => {
     for (const s of content.subjects) expect(content.topics.some((t) => t.subject === s.id), s.id).toBe(true);
     const epam = content.companyById.get('epam')!;
-    expect(epam.pages.map((p) => p.id)).toEqual(['overview', 'rounds', 'round-2-questions', 'round-3-questions', 'public-reports', 'checklist']);
+    expect(epam.pages.map((p) => p.id)).toEqual(['overview', 'study-path', 'rounds', 'round-2-questions', 'round-2-questions-2', 'round-3-questions', 'public-reports', 'checklist']);
   });
 
   it('internal links in company pages point at real topics and problems', () => {

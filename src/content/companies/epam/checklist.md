@@ -1,7 +1,7 @@
 ---
 page: checklist
 title: Revision checklist
-order: 6
+order: 8
 ---
 
 ## Before Round 2
@@ -21,6 +21,21 @@ order: 6
 - [ ] I can explain idempotency keys, saga and the outbox pattern
 - [ ] I can explain circuit breaker states and retry rules
 - [ ] I solved every EPAM-tagged coding problem under 25 minutes
+
+## Added for the most recent Round 2 report
+
+- [ ] I can write the 4th highest salary in SQL (DENSE_RANK) and in Java, and explain ROW_NUMBER vs RANK vs DENSE_RANK
+- [ ] I can explain how a B+ tree index works, the leftmost-prefix rule and four reasons an index is ignored
+- [ ] I can explain phantom reads with a timeline and how isolation levels differ between PostgreSQL and MySQL
+- [ ] I can walk through optimizing a slow query using EXPLAIN
+- [ ] I can state the REST constraints, safe vs idempotent methods and compare API versioning strategies
+- [ ] I can explain ForkJoinPool work stealing and when parallel streams are a bad idea
+- [ ] I can explain strong, soft, weak and phantom references
+- [ ] I can explain why `@BeforeAll` is static and when it need not be
+- [ ] I can explain RAG end to end and the failure modes
+- [ ] I can answer "how would you integrate an AI agent" with guardrails, fallback, evaluation and rollout
+- [ ] I have a true answer ready for the "Copilot got it wrong" question
+- [ ] I can describe SDLC stages, Scrum roles and Scrum vs Kanban from my own team's practice
 
 ## Before Round 3
 

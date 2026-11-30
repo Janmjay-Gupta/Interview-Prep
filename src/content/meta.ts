@@ -39,9 +39,26 @@ export const subjects: SubjectMeta[] = [
     ],
   },
   {
+    id: 'sql', title: 'SQL and databases', icon: 'database',
+    description: 'Window functions, how indexes work inside, query tuning and transaction isolation, with queries verified on a real engine.',
+    groups: [
+      { id: 'querying', title: 'Writing queries' },
+      { id: 'internals', title: 'Indexes and performance' },
+      { id: 'transactions', title: 'Transactions' },
+    ],
+  },
+  {
     id: 'angular', title: 'Angular', icon: 'triangle',
     description: 'The minimum viable depth for a backend-leaning full-stack interview.',
     groups: [{ id: 'core', title: 'Angular essentials' }],
+  },
+  {
+    id: 'ai', title: 'AI tools for developers', icon: 'sparkles',
+    description: 'LLMs, RAG, integrating AI agents into an application, and how to verify AI-generated code.',
+    groups: [
+      { id: 'foundations', title: 'Foundations' },
+      { id: 'applied', title: 'Applied' },
+    ],
   },
   {
     id: 'design', title: 'System design (Round 3)', icon: 'blocks',

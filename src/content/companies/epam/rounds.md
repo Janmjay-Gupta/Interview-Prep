@@ -1,7 +1,7 @@
 ---
 page: rounds
 title: Round-wise plan
-order: 2
+order: 3
 ---
 
 ## Round 1: coding and Java fundamentals (if scheduled)

@@ -20,10 +20,10 @@ Everything on these pages is **candidate-reported, not official**, and the proce
 
 | Priority | Study |
 | --- | --- |
-| Highest | [HashMap internals](/topic/hashmap-internals), [equals and hashCode](/topic/equals-hashcode), [Streams](/topic/streams-internals) and [drills](/topic/stream-coding-drills), [@Transactional](/topic/transactional-internals), [N+1](/topic/jpa-n-plus-one), [DI and circular dependencies](/topic/spring-di-circular), [proxies](/topic/spring-proxies-aop) |
+| Highest | [Window functions and Nth highest salary](/topic/sql-window-functions), [SQL indexes](/topic/sql-indexes-internals), [HashMap internals](/topic/hashmap-internals), [equals and hashCode](/topic/equals-hashcode), [Streams](/topic/streams-internals) and [drills](/topic/stream-coding-drills), [@Transactional](/topic/transactional-internals), [N+1](/topic/jpa-n-plus-one), [DI and circular dependencies](/topic/spring-di-circular), [proxies](/topic/spring-proxies-aop) |
 | High | [Concurrency](/topic/jmm-volatile), [locks and deadlock](/topic/locks-deadlock), [GC and OOM](/topic/jvm-memory-gc), [resilience](/topic/resilience-patterns), [saga and idempotency](/topic/distributed-consistency), [your project kit](/topic/project-story-kit) |
 | Medium | [Kafka](/topic/kafka-fundamentals), [modern Java](/topic/modern-java-features), [SOLID and patterns](/topic/solid-and-patterns), [testing](/topic/testing-junit-mockito), [Round 3 design](/topic/order-inventory-payment), [code review](/topic/code-review-checklist) |
 | Light | [Angular](/topic/angular-change-detection), [Docker, Kubernetes, CI/CD](/topic/devops-docker-k8s-cicd), [Actuator](/topic/actuator-error-handling) |
 
 > [!TIP]
-> Use the next tabs in order: **Round-wise plan** (what to do each day), **Round 2 questions** and **Round 3 questions** (every question your friend reported, mapped to the page that answers it), **Public reports** (extra topics reported elsewhere), and the **Checklist**.
+> Use the next tabs in order: **Study path** (the recruiter's topic list mapped to a progressive learning order, with a compressed day plan), **Round-wise plan**, the two **Round 2 questions** tabs and **Round 3 questions** (every question reported by your friends, mapped to the page that answers it), **Public reports**, and the **Checklist**.

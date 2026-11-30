@@ -131,6 +131,12 @@ A: `@PostConstruct` or `InitializingBean` for per-bean init, `ApplicationRunner`
 
 Q: What happens when you inject a prototype bean into a singleton?
 A: The singleton receives one prototype instance at creation and keeps it, so it is effectively a singleton too. Use `ObjectProvider<T>`, `@Lookup` or a scoped proxy to get a new instance per use.
+
+Q: What is the difference between IoC and DI?
+A: Inversion of Control is the broad principle: the framework, not your code, controls creating objects and calling your code. Dependency Injection is one technique for achieving it: the container supplies an object's collaborators (through the constructor, setter or field) instead of the object creating them. IoC is the idea, DI is how Spring implements it (other IoC forms include callbacks and the template method pattern).
+
+Q: What are the types of bean scopes in Spring?
+A: `singleton` (default, one instance per container), `prototype` (a new instance each time it is requested), and the web scopes `request` (one per HTTP request), `session` (one per HTTP session), `application` (one per ServletContext) and `websocket`. Custom scopes are possible. Singletons must be thread-safe; a prototype injected into a singleton needs `ObjectProvider` or a scoped proxy to get a fresh instance each time.
 ````
 
 ## Knowledge check
